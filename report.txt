@@ -1,0 +1,523 @@
+=== HEALTHCHECK ===
+{
+  "ok": true,
+  "timestamp": "2026-06-24T02:53:37.855023+00:00",
+  "websocket_port": 62134,
+  "app": {
+    "name": "GitHub Copilot",
+    "version": "1.0.6",
+    "commit": "a58b123",
+    "platform": "windows",
+    "arch": "x86_64",
+    "exe_path": "D:\\GithubCopilot\\GitHub Copilot\\github.exe",
+    "build_debug": false
+  },
+  "env": {
+    "copilot_home": "C:\\Users\\derek\\.copilot",
+    "copilot_home_exists": true,
+    "copilot_cli_path": null,
+    "path": "C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;D:\\Multipass\\bin;C:\\Users\\derek\\.local\\bin;C:\\Users\\derek\\AppData\\Local\\Microsoft\\WindowsApps;D:\\Microsoft VS Code\\bin",
+    "effective_path": "C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;D:\\Multipass\\bin;C:\\Users\\derek\\.local\\bin;C:\\Users\\derek\\AppData\\Local\\Microsoft\\WindowsApps;D:\\Microsoft VS Code\\bin",
+    "path_entries": 11,
+    "effective_path_entries": 11
+  },
+  "copilot": {
+    "found": true,
+    "source": "bundled",
+    "bundled_version": "1.0.64-1",
+    "path": "C:\\Users\\derek\\AppData\\Local\\github-copilot-sdk\\cli\\1.0.64-1\\copilot.exe",
+    "version": "Copilot binary version: 1.0.64-1",
+    "version_error": null,
+    "version_timed_out": false
+  },
+  "git": {
+    "found": false,
+    "path": null,
+    "bundled_version": "2.53.0-3",
+    "version": null,
+    "version_error": "Git executable not found in effective PATH",
+    "lfs_available": false,
+    "resolution_source": "not_found",
+    "process_path_entry_count": 11,
+    "on_process_path": false,
+    "on_extended_path": false,
+    "on_live_registry_path": false,
+    "candidates": [
+      {
+        "path": "C:\\Program Files\\Git\\cmd",
+        "exists": false
+      },
+      {
+        "path": "C:\\Program Files\\Git\\bin",
+        "exists": false
+      },
+      {
+        "path": "C:\\Program Files (x86)\\Git\\cmd",
+        "exists": false
+      },
+      {
+        "path": "C:\\Program Files (x86)\\Git\\bin",
+        "exists": false
+      },
+      {
+        "path": "C:\\Users\\derek\\AppData\\Local\\Programs\\Git\\cmd",
+        "exists": false
+      },
+      {
+        "path": "C:\\Users\\derek\\AppData\\Local\\Programs\\Git\\bin",
+        "exists": false
+      }
+    ]
+  },
+  "gh_cli": {
+    "found": true,
+    "source": "bundled",
+    "bundled_version": "2.95.0",
+    "path": "C:\\Users\\derek\\AppData\\Local\\copilot-desktop-gh-2.95.0\\gh.exe",
+    "version": "2.95.0",
+    "version_error": null,
+    "meets_minimum_version": true,
+    "minimum_version": "2.20.0"
+  },
+  "auth": {
+    "status": "ok",
+    "message": "GitHub authorization is valid.",
+    "login": "DERK333",
+    "host": "github.com"
+  },
+  "repo_storage": {
+    "repos_root": "C:\\Users\\derek\\.copilot\\repos",
+    "repos_root_exists": true,
+    "repos_root_is_dir": true,
+    "repos_root_writable": true,
+    "repos_root_writable_error": null,
+    "repos_root_path_length": 29,
+    "windows_long_path_risk": false
+  },
+  "database": {
+    "path": "C:\\Users\\derek\\.copilot\\data.db",
+    "schema_version": 44,
+    "latest_supported_schema_version": 44,
+    "schema_version_error": null,
+    "legacy_fixup_ran": false,
+    "recovered_from_backup": false,
+    "recovered_backup_version": null,
+    "unexpected_fresh_install": false,
+    "available": true
+  }
+}
+
+=== APP STATE ===
+{
+  "pid": 35328,
+  "uptime_seconds": 172,
+  "websocket_port": 62134,
+  "log_file": "C:\\Users\\derek\\.copilot\\logs\\github-app.35328.log"
+}
+
+=== EXPERIMENTS ===
+{
+  "capturedAt": "2026-06-24T02:54:11.712Z",
+  "access": {
+    "hasStaffAccess": false,
+    "hasDevAccess": false
+  },
+  "enabledExperimentIds": [
+    "beautiful_mermaid",
+    "bundled_git",
+    "cloud_sessions",
+    "rubber_duck"
+  ],
+  "experiments": [
+    {
+      "id": "office_canvas",
+      "name": "Office canvases",
+      "group": "canvas",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "rename_session_to_pr_title",
+      "name": "Rename session to PR title",
+      "group": "sessions",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "verbosity_control",
+      "name": "Verbosity control",
+      "group": "sessions",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "all_users",
+      "userConfigurable": "all_users",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "archived_session_retention",
+      "name": "Archived session cleanup",
+      "group": "sessions",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "group_view",
+      "name": "Group view",
+      "group": "sessions",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "canvas_first_session",
+      "name": "Start from a canvas",
+      "group": "canvas",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "mcp_apps",
+      "name": "Inline MCP Apps",
+      "group": "agents",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "beautiful_mermaid",
+      "name": "Beautiful Mermaid",
+      "group": "canvas",
+      "enabled": true,
+      "optedIn": true,
+      "explicitOverride": null,
+      "defaultOn": "all_users",
+      "visibility": "all_users",
+      "userConfigurable": "none",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "plan_tab",
+      "name": "Plan tab",
+      "group": "canvas",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "diff_pins_read",
+      "name": "Git-backed workspace diff reads",
+      "group": "diffs",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "launch_at_login",
+      "name": "Start on system start",
+      "group": "system",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "immersive_fullscreen",
+      "name": "Immersive full screen",
+      "group": "canvas",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "session_automations",
+      "name": "Session automations",
+      "group": "agents",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "all_users",
+      "userConfigurable": "all_users",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "voice_mode",
+      "name": "Voice dictation",
+      "group": "system",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "all_users",
+      "userConfigurable": "all_users",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable design skill",
+      "group": "other",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "all_users",
+      "userConfigurable": "all_users",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "diff_compact_unified_rows",
+      "name": "Compact unified diff rows",
+      "group": "diffs",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "diff_v3_custom_text_selection",
+      "name": "Custom diff text selection",
+      "group": "diffs",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "workspace_diff_enrich_lite",
+      "name": "Parallel workspace diff stats",
+      "group": "diffs",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "multi_window",
+      "name": "Multi-window",
+      "group": "system",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "staff",
+      "userConfigurable": "all_users",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "grouped_inbox_full_view",
+      "name": "Full view for details",
+      "group": "other",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "staff",
+      "userConfigurable": "all_users",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "sidebar_session_redesign",
+      "name": "Sidebar redesign",
+      "group": "sessions",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "staff",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "session_archive",
+      "name": "Session archive",
+      "group": "sessions",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "session_memory",
+      "name": "Memory",
+      "group": "sessions",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "rich_composer",
+      "name": "Rich composer",
+      "group": "other",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "dev",
+      "userConfigurable": "dev",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "image_generation",
+      "name": "Image generation tool",
+      "group": "other",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "dev",
+      "userConfigurable": "dev",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "bundled_git",
+      "name": "Use bundled git",
+      "group": "system",
+      "enabled": true,
+      "optedIn": true,
+      "explicitOverride": null,
+      "defaultOn": "all_users",
+      "visibility": "all_users",
+      "userConfigurable": "all_users",
+      "parentId": null,
+      "requiresRestart": true
+    },
+    {
+      "id": "remote_host",
+      "name": "Remote agent hosts",
+      "group": "system",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": true
+    },
+    {
+      "id": "cloud_sessions",
+      "name": "Cloud sessions",
+      "group": "sessions",
+      "enabled": true,
+      "optedIn": true,
+      "explicitOverride": null,
+      "defaultOn": "all_users",
+      "visibility": "all_users",
+      "userConfigurable": "all_users",
+      "parentId": null,
+      "requiresRestart": false
+    },
+    {
+      "id": "rubber_duck",
+      "name": "Rubber-duck agent",
+      "group": "agents",
+      "enabled": true,
+      "optedIn": true,
+      "explicitOverride": null,
+      "defaultOn": "all_users",
+      "visibility": "all_users",
+      "userConfigurable": "all_users",
+      "parentId": null,
+      "requiresRestart": true
+    },
+    {
+      "id": "shared_file_watcher",
+      "name": "Shared file watcher",
+      "group": "system",
+      "enabled": false,
+      "optedIn": false,
+      "explicitOverride": null,
+      "defaultOn": "none",
+      "visibility": "staff",
+      "userConfigurable": "staff",
+      "parentId": null,
+      "requiresRestart": true
+    }
+  ]
+}
